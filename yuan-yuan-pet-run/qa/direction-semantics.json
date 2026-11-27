@@ -1,0 +1,118 @@
+{
+  "source": "final 16-direction QA sheet at native 192x208 cells; blind A/B review combined with labeled review",
+  "review_notes": "All four cardinals passed. Intermediate A/B reviews showed some ambiguity on near-axis diagonals. Labeled normal-size inspection confirmed the intended quadrant from eye, nose, and head landmarks; those cells are recorded as warnings rather than unreviewed passes.",
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "evidence": "Pupils lift above eye center; nose and face pitch upward."
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "evidence": "Eyes sit high and slightly toward viewer-right; nose remains near center, so the horizontal component is subtle."
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Nose and both pupils shift toward viewer-right and above center."
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "evidence": "Nose points right; visible pupils angle slightly above the horizontal line."
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "evidence": "Nose tip and pupils aim toward the right image edge."
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "evidence": "Head yaws right; pupils and chin sit slightly below center, with a modest downward component."
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Nose points right and pupils sit below eye center."
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "evidence": "Face remains turned right while the eyes lower; close to the down axis, but the rightward nose offset remains visible."
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "evidence": "Chin lowers and both pupils point below the head center."
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "evidence": "Eyes point down; nose/head angle shifts slightly toward viewer-left, though the lateral component is mild."
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "evidence": "Nose sits to the left of the head center and both pupils look downward; diagonal cue is visible but subtle at 192px."
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Three-quarter face turns left and pupils remain low."
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "evidence": "Nose tip and face plane point to the left image edge."
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "warning",
+      "evidence": "Head turns left and pupils lift; the upward component is slightly subtle."
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Face plane points left and pupils aim above eye center."
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "warning",
+      "evidence": "Pupils lift toward the top and head angle leans left; the lateral cue is subtle near the up axis."
+    }
+  ]
+}

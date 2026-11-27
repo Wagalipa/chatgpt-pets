@@ -1,0 +1,352 @@
+{
+  "pet_id": "yuan-yuan",
+  "display_name": "\u5143\u5143",
+  "description": "\u4e00\u4f4d\u7a7f\u9ed1\u767d\u857e\u7d72\u5973\u50d5\u88dd\u3001\u6eab\u67d4\u53c8\u4fcf\u76ae\u7684\u8ff7\u4f60\u5925\u4f34\uff1b\u6703\u7728\u773c\u3001\u63ee\u624b\u3001\u52aa\u529b\u601d\u8003\u4e26\u5e36\u8457\u751c\u7b11\u70ba\u4f60\u52a0\u6cb9\u3002.",
+  "created_at": "2026-11-27T13:28:11.126387+00:00",
+  "sprite_version_number": 2,
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 2288
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frames": 6,
+      "purpose": "calm resting, breathing, and blinking loop"
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frames": 8,
+      "purpose": "rightward drag movement loop"
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frames": 8,
+      "purpose": "leftward drag movement loop"
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frames": 4,
+      "purpose": "greeting or attention gesture"
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frames": 5,
+      "purpose": "hover or playful jump"
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frames": 8,
+      "purpose": "blocked, failed, or cancelled reaction"
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frames": 6,
+      "purpose": "waiting for approval, help, or user input"
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frames": 6,
+      "purpose": "active task work or processing"
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frames": 6,
+      "purpose": "ready or completed output review"
+    },
+    {
+      "state": "look-row-9",
+      "row": 9,
+      "frames": 8,
+      "directions": [
+        "000",
+        "022.5",
+        "045",
+        "067.5",
+        "090",
+        "112.5",
+        "135",
+        "157.5"
+      ],
+      "purpose": "clockwise look directions from up through down-right"
+    },
+    {
+      "state": "look-row-10",
+      "row": 10,
+      "frames": 8,
+      "directions": [
+        "180",
+        "202.5",
+        "225",
+        "247.5",
+        "270",
+        "292.5",
+        "315",
+        "337.5"
+      ],
+      "purpose": "clockwise look directions from down through up-left"
+    }
+  ],
+  "layout_guides": [
+    {
+      "state": "idle",
+      "path": "references\\layout-guides\\idle.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-right",
+      "path": "references\\layout-guides\\running-right.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-left",
+      "path": "references\\layout-guides\\running-left.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waving",
+      "path": "references\\layout-guides\\waving.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "jumping",
+      "path": "references\\layout-guides\\jumping.png",
+      "width": 960,
+      "height": 208,
+      "frames": 5,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "failed",
+      "path": "references\\layout-guides\\failed.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waiting",
+      "path": "references\\layout-guides\\waiting.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running",
+      "path": "references\\layout-guides\\running.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "review",
+      "path": "references\\layout-guides\\review.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-row-9",
+      "path": "references\\layout-guides\\look-row-9.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-row-10",
+      "path": "references\\layout-guides\\look-row-10.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-cardinals",
+      "path": "references\\layout-guides\\look-cardinals.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    }
+  ],
+  "references": [
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-01.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u767d\u8272\u80cc\u666f\u4e0b\u7684\u53ef\u611b\u5973\u50d5\u8096\u50cf.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-01.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-02.png",
+      "width": 1076,
+      "height": 1076,
+      "mode": "RGBA",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u767d\u5e95\u751c\u7f8e\u5973\u50d5\u8096\u50cf2.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-02.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-03.png",
+      "width": 1198,
+      "height": 1313,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u767d\u5e95\u76ba\u7709\u561f\u5634\u5973\u50d5\u8096\u50cf.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-03.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-04.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u4fcf\u76ae\u561f\u5634\u5973\u50d5\u8096\u50cf.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-04.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-05.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u751c\u7f8e\u5973\u50d5\u98a8\u5beb\u771f\u4eba\u9ad4\u85dd\u8853.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-05.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-06.png",
+      "width": 1166,
+      "height": 1349,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u751c\u7f8e\u767d\u9ed1\u5973\u50d5\u8096\u50cf.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-06.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-07.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u751c\u7f8e\u857e\u7d72\u5973\u50d5\u8096\u50cf.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-07.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-08.png",
+      "width": 1086,
+      "height": 1246,
+      "mode": "RGBA",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u751c\u7b11\u5973\u50d5\u9020\u578b\u8096\u50cf2.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-08.png"
+    },
+    {
+      "path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-09.png",
+      "width": 1086,
+      "height": 1251,
+      "mode": "RGBA",
+      "format": "PNG",
+      "source_path": "D:\\Dropbox\\Images\\Avatar\\\u5973\u50d5\\\u958b\u5fc3\u61c9\u63f4\u5973\u50d5\u5973\u5b692.png",
+      "copied_path": "E:\\AI\\Notes\\yuan-yuan-pet-run\\references\\reference-09.png"
+    }
+  ],
+  "chroma_key": {
+    "hex": "#00FFFF",
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "name": "cyan",
+    "selection": "auto",
+    "score": 215.52
+  },
+  "pet_notes": "Inspired by user supplied maid portraits: young adult woman with long dark brown hair with soft bangs, warm brown eyes, pale skin, small cheek beauty marks, white frilled maid headband and white lace bib over a black puff-sleeve dress. Tasteful friendly chibi mascot, cheerful and mildly mischievous, no photorealism, no sexualization. Expressions include warm smile, playful pout and side-eye, shy downward glance, focused look, enthusiastic cheering with fists. Keep outfit modest and face readable.",
+  "style_preset": "plush",
+  "style_notes": "",
+  "style_contract": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `plush`: Soft plush toy mascot with rounded stitched forms, fuzzy fabric feel, simple sewn details, and readable toy-like proportions.",
+  "brand_name": "",
+  "brand_brief": "",
+  "brand_sources": [],
+  "pet_safe_style": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction.",
+  "primary_generation_skill": "$imagegen"
+}

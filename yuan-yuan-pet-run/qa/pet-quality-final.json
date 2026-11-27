@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "atlas": "E:\\AI\\Notes\\yuan-yuan-pet-run\\final\\spritesheet-extended-rev7-despilled.png",
+  "encoded_bytes": 2814930,
+  "sha256": "00db7fbd01fae9888c168ab88216738d079e9731c09cac1d924a968ff7940279",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      198,
+      172,
+      193,
+      202
+    ],
+    "airborne_lift_pixels": 30,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 95.5,
+    "look_centers_x": [
+      94.5,
+      89.0,
+      86.5,
+      86.0,
+      85.5,
+      85.5,
+      85.0,
+      87.5,
+      95.5,
+      97.5,
+      99.5,
+      98.5,
+      98.0,
+      98.5,
+      96.5,
+      95.5
+    ],
+    "look_widths": [
+      99,
+      100,
+      99,
+      100,
+      99,
+      99,
+      98,
+      99,
+      89,
+      87,
+      87,
+      87,
+      84,
+      79,
+      83,
+      87
+    ],
+    "maximum_center_drift_pixels": 10.5,
+    "maximum_width_ratio": 1.2658227848101267
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 022.5 accepted with a reviewed warning",
+    "look direction 067.5 accepted with a reviewed warning",
+    "look direction 112.5 accepted with a reviewed warning",
+    "look direction 157.5 accepted with a reviewed warning",
+    "look direction 202.5 accepted with a reviewed warning",
+    "look direction 225 accepted with a reviewed warning",
+    "look direction 292.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "157.5->180 diff is a local outlier (4323 pixels vs neighbor average 1479)",
+    "157.5->180 center shift is high (11.7px)",
+    "157.5->180 sprite area ratio is high (1.19)",
+    "337.5->000 diff is a local outlier (4295 pixels vs neighbor average 1464)",
+    "337.5->000 center shift is high (10.0px)",
+    "337.5->000 sprite area ratio is high (1.31)"
+  ]
+}
